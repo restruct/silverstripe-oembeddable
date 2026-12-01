@@ -77,7 +77,6 @@ class OEmbeddableField extends FormField
         Requirements::css('restruct/silverstripe-oembeddable:client/dist/styles/oembeddable.css');
         Requirements::javascript('restruct/silverstripe-oembeddable:client/dist/js/oembeddable.js');
 
-//        if ($this->object && $this->object->ID) {
             $properties['SourceURL'] = TextField::create($this->getName() . '[sourceurl]', '')
                 ->setAttribute('placeholder', _t('OEmbeddable.SOURCEURL', 'Source URL'));
 
@@ -125,10 +124,6 @@ class OEmbeddableField extends FormField
                     );
                 }
             }
-//        } else {
-//            $properties['SourceURL'] = TextField::create($this->getName() . '[sourceurl]', '')
-//                ->setAttribute('placeholder', _t('OEmbeddable.SOURCEURL', 'Source URL'));
-//        }
 
         $field = parent::FieldHolder($properties);
 

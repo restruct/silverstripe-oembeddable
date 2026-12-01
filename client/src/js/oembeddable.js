@@ -11,6 +11,7 @@ import $ from 'jquery';
 
       let button = $(this);
       button.val(button.data('trnslLoading'));
+      // Kept: the success handler below still removes 'disabled', so disabling looks intended; why it was switched off is not recorded
 //      button.prop('disabled', 'disabled');
 
       $.post(

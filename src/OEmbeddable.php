@@ -51,7 +51,6 @@ class OEmbeddable
     public function setFromURL($url)
     {
         if ($url) {
-            // array('image' => array('minImageWidth' => $this->Width, 'minImageHeight' => $this->Height)));
             $info = Embed::create($url);
             $this->setFromEmbed($info);
         }
