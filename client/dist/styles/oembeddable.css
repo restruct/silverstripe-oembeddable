@@ -1,18 +1,1 @@
-.embeddableUrl.input-group {
-  margin-bottom: 1rem;
-}
-.embeddableUrl.input-group .btn.loadEmbeddableData {
-  margin-right: 0;
-}
-
-.embeddableProperties {
-  margin-top: 1rem;
-  padding: 1rem;
-  border: 1px solid #dbe0e9;
-  border-radius: 4px;
-  max-width: 508px;
-}
-.embeddableProperties img {
-  height: auto;
-  max-width: 100%;
-}
+.embeddableUrl.input-group{margin-bottom:1rem}.embeddableUrl.input-group .btn.loadEmbeddableData{margin-right:0}.embeddableProperties{border:1px solid #dbe0e9;border-radius:4px;max-width:508px;margin-top:1rem;padding:1rem}.embeddableProperties img{max-width:100%;height:auto}

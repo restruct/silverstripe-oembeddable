@@ -72,3 +72,20 @@ Sheadawson\Linkable\Models\EmbeddedObject:
 Restruct\Silverstripe\OEmbedable\OEmbeddable:
   table_name: 'OEmbeddable'
 ```
+
+## Building the front-end assets
+
+The built CSS and JS in `client/dist/` are committed, so installing the module needs no Node
+tooling. To change them, edit `client/src/` and rebuild with [Vite](https://vite.dev), from a
+checkout of the module (Node `^20.19` or `>=22.12`; the lockfile is `yarn.lock`):
+
+```bash
+yarn install
+yarn build    # minified, what gets committed
+yarn dev      # unminified, with inline source maps
+yarn watch    # as dev, rebuilding on change
+```
+
+`build-assets.mjs` runs one Vite build for the stylesheet and one for `oembeddable.js` (an IIFE,
+since `OEmbeddableField` loads it as a classic script). Output names and paths are fixed, because
+the field loads them by path.
